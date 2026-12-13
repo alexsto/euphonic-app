@@ -54,7 +54,7 @@ section { padding: 56px 0; border-top: 1px solid var(--line); }
 .cols ul { padding-left: 18px; margin: 0; }
 .cols li { margin: 4px 0; font-size: 15px; }
 
-.doc { max-width: 760px; padding: 56px 24px 80px; }
+.doc { max-width: 808px; margin: 0 auto; padding: 56px 24px 80px; }
 .doc h2 { margin-top: 44px; }
 details { border: 1px solid var(--line); border-radius: 8px; background: var(--panel); margin: 10px 0; }
 summary { cursor: pointer; padding: 14px 18px; font-weight: 600; color: var(--ink); list-style: none; }
