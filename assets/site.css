@@ -28,7 +28,7 @@ p, li { color: var(--mid); }
 strong { color: var(--ink); font-weight: 600; }
 code, kbd { font: 14px var(--mono); background: var(--cell); border: 1px solid var(--line); border-radius: 4px; padding: 1px 5px; color: var(--ink); }
 
-.hero { padding: 72px 0 48px; display: grid; grid-template-columns: 1fr 200px; gap: 40px; align-items: center; }
+.hero { padding: 72px 24px 48px; display: grid; grid-template-columns: 1fr 200px; gap: 40px; align-items: center; }
 .hero .icon { width: 200px; border-radius: 44px; box-shadow: 0 20px 60px rgba(226, 35, 26, .18); }
 .hero p.lead { font-size: 20px; max-width: 620px; }
 .cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 26px; }
@@ -71,7 +71,7 @@ footer a { color: var(--mid); text-decoration: none; }
 footer .legal { flex-basis: 100%; margin-top: 6px; }
 
 @media (max-width: 760px) {
-  .hero { grid-template-columns: 1fr; padding-top: 40px; }
+  .hero { grid-template-columns: 1fr; padding-top: 40px; gap: 24px; }
   .hero .icon { width: 120px; border-radius: 27px; order: -1; }
   .gallery, .cols { grid-template-columns: 1fr; }
   .zones { grid-template-columns: 1fr 1fr; }
